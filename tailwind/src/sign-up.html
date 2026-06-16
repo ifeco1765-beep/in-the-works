@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account | Nice-Xclusive Events Platform</title>
+  <link rel="stylesheet" href="/tailwind/src/output.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="relative min-h-screen bg-[#06030F] text-white overflow-x-hidden [font-family:'Montserrat',sans-serif]">
+
+  <!-- Background glow -->
+  <div class="fixed inset-0 pointer-events-none z-0 [background:radial-gradient(ellipse_80%_70%_at_10%_50%,rgba(80,20,120,0.45)_0%,transparent_65%),radial-gradient(ellipse_50%_60%_at_90%_30%,rgba(60,10,100,0.25)_0%,transparent_60%)]"></div>
+
+  <div class="relative z-10 min-h-screen grid grid-cols-1 lg:grid-cols-2">
+
+    <!-- LEFT: Decorative panel -->
+    <div class="hidden lg:flex flex-col justify-between relative overflow-hidden">
+
+      <!-- Background image -->
+      <div class="absolute inset-0 bg-[#06030F]">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=900&q=80"
+          alt="Luxury event" class="w-full h-full object-cover opacity-30" />
+        <div class="absolute inset-0 [background:linear-gradient(135deg,rgba(6,3,15,0.7)_0%,rgba(80,20,120,0.4)_50%,rgba(6,3,15,0.8)_100%)]"></div>
+      </div>
+
+      <!-- Content -->
+      <div class="relative z-10 p-12 flex flex-col justify-between h-full">
+
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-xl border border-yellow-500 flex items-center justify-center bg-gradient-to-br from-yellow-400 to-yellow-700 shadow-lg shadow-yellow-500/20">
+            <span class="[font-family:'Cinzel',serif] text-lg font-bold text-black">NX</span>
+          </div>
+          <div>
+            <h1 class="[font-family:'Cinzel',serif] text-white text-lg font-semibold tracking-wide">Nice-Xclusive</h1>
+            <p class="text-yellow-500 text-[9px] tracking-[4px] uppercase">Events Platform</p>
+          </div>
+        </a>
+
+        <!-- Center text -->
+        <div>
+          <div class="inline-flex items-center gap-3 mb-6">
+            <span class="w-8 h-px bg-yellow-500 block"></span>
+            <span class="[font-family:'Cinzel',serif] text-yellow-500 text-[10px] font-semibold tracking-[0.4em] uppercase">Join Us Today</span>
+          </div>
+          <h2 class="[font-family:'Cinzel',serif] text-4xl font-bold text-white leading-tight mb-4">
+            Your Next <br>Unforgettable<br> Event Awaits.
+          </h2>
+          <p class="[font-family:'Cormorant_Garamond',serif] text-white/50 text-lg font-light leading-relaxed max-w-sm">
+            Join thousands of event lovers and organizers on Nigeria's most exclusive events platform.
+          </p>
+        </div>
+
+        <!-- Stats -->
+        <div class="flex gap-8 pt-6 border-t border-yellow-500/20">
+          <div>
+            <p class="[font-family:'Cinzel',serif] text-2xl font-bold ">1000+</p>
+            <p class="text-white/40 text-xs mt-1">Happy Users</p>
+          </div>
+          <div class="w-px bg-yellow-500/20"></div>
+          <div>
+            <p class="[font-family:'Cinzel',serif] text-2xl font-bold">500+</p>
+            <p class="text-white/40 text-xs mt-1">Events Hosted</p>
+          </div>
+          <div class="w-px bg-yellow-500/20"></div>
+          <div>
+            <p class="[font-family:'Cinzel',serif] text-2xl font-bold">200+</p>
+            <p class="text-white/40 text-xs mt-1">Vendors</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- RIGHT: Sign up form -->
+    <div class="flex flex-col justify-center px-6 sm:px-12 lg:px-16 py-12">
+
+      <!-- Mobile logo -->
+      <div class="flex lg:hidden items-center gap-3 mb-10">
+        <div class="w-10 h-10 rounded-xl border border-yellow-500 flex items-center justify-center bg-gradient-to-br from-yellow-400 to-yellow-700">
+          <span class="[font-family:'Cinzel',serif] text-base font-bold text-black">NX</span>
+        </div>
+        <div>
+          <h1 class="[font-family:'Cinzel',serif] text-white text-base font-semibold tracking-wide">Nice-Xclusive</h1>
+          <p class="text-yellow-500 text-[8px] tracking-[3px] uppercase">Events Platform</p>
+        </div>
+      </div>
+
+      <!-- Heading -->
+      <div class="mb-8">
+        <div class="inline-flex items-center gap-3 mb-4">
+          <span class="w-7 h-px bg-yellow-500 block"></span>
+          <span class="[font-family:'Cinzel',serif] text-yellow-500 text-[10px] font-semibold tracking-[0.4em] uppercase">Get Started</span>
+        </div>
+        <h2 class="[font-family:'Cinzel',serif] text-3xl font-bold text-white mb-2">Create Your Account</h2>
+        <p class="[font-family:'Cormorant_Garamond',serif] text-white/50 text-base font-light">Already have an account?
+          <a href="/tailwind/src/sign-in.html" class="text-yellow-400 hover:text-yellow-300 transition underline underline-offset-2">Sign in here</a>
+        </p>
+      </div>
+
+      <!-- Account type toggle (CSS only) -->
+      <div class="flex rounded-xl border border-yellow-500/20 bg-white/[0.03] p-1 mb-8">
+        <a href="/tailwind/src/sign-up.html" class="flex-1 py-2.5 text-center text-xs font-semibold tracking-wider uppercase [font-family:'Cinzel',serif] bg-yellow-500 text-black rounded-lg transition">
+          Attendee
+        </a>
+        <a href="/tailwind/src/organizer.html" class="flex-1 py-2.5 text-center text-xs font-semibold tracking-wider uppercase [font-family:'Cinzel',serif] text-white/50 hover:text-yellow-400 transition rounded-lg">
+          Organizer
+        </a>
+      </div>
+
+      <!-- Form -->
+      <div class="space-y-5">
+
+        <!-- Name row -->
+        <div class="grid grid-cols-2 gap-4">
+          <div class="flex flex-col gap-2">
+            <label class="[font-family:'Cinzel',serif] text-yellow-500 text-[10px] font-semibold tracking-widest uppercase">First Name</label>
+            <input type="text" placeholder="Nice"
+              class="w-full px-4 py-3.5 bg-white/[0.04] border border-yellow-500/20 rounded-xl text-white text-sm placeholder-white/25 focus:outline-none focus:border-yellow-500 focus:bg-yellow-500/[0.05] transition duration-300" />
+          </div>
+          <div class="flex flex-col gap-2">
+            <label class="[font-family:'Cinzel',serif] text-yellow-500 text-[10px] font-semibold tracking-widest uppercase">Last Name</label>
+            <input type="text" placeholder="Xcusive"
+              class="w-full px-4 py-3.5 bg-white/[0.04] border border-yellow-500/20 rounded-xl text-white text-sm placeholder-white/25 focus:outline-none focus:border-yellow-500 focus:bg-yellow-500/[0.05] transition duration-300" />
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="flex flex-col gap-2">
+          <label class="[font-family:'Cinzel',serif] text-yellow-500 text-[10px] font-semibold tracking-widest uppercase">Email Address</label>
+          <input type="email" placeholder="Nice@example.com"
+            class="w-full px-4 py-3.5 bg-white/[0.04] border border-yellow-500/20 rounded-xl text-white text-sm placeholder-white/25 focus:outline-none focus:border-yellow-500 focus:bg-yellow-500/[0.05] transition duration-300" />
+        </div>
+
+        <!-- Phone -->
+        <div class="flex flex-col gap-2">
+          <label class="[font-family:'Cinzel',serif] text-yellow-500 text-[10px] font-semibold tracking-widest uppercase">Phone Number</label>
+          <input type="tel" placeholder="+234 800 000 0000"
+            class="w-full px-4 py-3.5 bg-white/[0.04] border border-yellow-500/20 rounded-xl text-white text-sm placeholder-white/25 focus:outline-none focus:border-yellow-500 focus:bg-yellow-500/[0.05] transition duration-300" />
+        </div>
+
+        <!-- Password -->
+        <div class="flex flex-col gap-2">
+          <label class="[font-family:'Cinzel',serif] text-yellow-500 text-[10px] font-semibold tracking-widest uppercase">Password</label>
+          <input type="password" placeholder="Create a strong password"
+            class="w-full px-4 py-3.5 bg-white/[0.04] border border-yellow-500/20 rounded-xl text-white text-sm placeholder-white/25 focus:outline-none focus:border-yellow-500 focus:bg-yellow-500/[0.05] transition duration-300" />
+          <p class="text-white/30 text-[10px] mt-1">Min. 8 characters with at least one number and symbol</p>
+        </div>
+
+        <!-- Confirm Password -->
+        <div class="flex flex-col gap-2">
+          <label class="[font-family:'Cinzel',serif] text-yellow-500 text-[10px] font-semibold tracking-widest uppercase">Confirm Password</label>
+          <input type="password" placeholder="Repeat your password"
+            class="w-full px-4 py-3.5 bg-white/[0.04] border border-yellow-500/20 rounded-xl text-white text-sm placeholder-white/25 focus:outline-none focus:border-yellow-500 focus:bg-yellow-500/[0.05] transition duration-300" />
+        </div>
+
+        <!-- Terms checkbox -->
+        <label class="flex items-start gap-3 cursor-pointer group">
+          <input type="checkbox" class="mt-0.5 w-4 h-4 accent-yellow-500 rounded cursor-pointer" />
+          <span class="text-white/50 text-xs leading-relaxed">
+            I agree to the
+            <a href="/tailwind/src/terms.html" class="text-yellow-400 hover:text-yellow-300 transition underline underline-offset-2">Terms of Use</a>,
+            <a href="/tailwind/src/terms.html" class="text-yellow-400 hover:text-yellow-300 transition underline underline-offset-2">Conditions</a> and
+            <a href="/tailwind/src/terms.html" class="text-yellow-400 hover:text-yellow-300 transition underline underline-offset-2">Privacy Policy</a>
+            of Nice-Xclusive Events Platform.
+          </span>
+        </label>
+
+        <!-- Submit -->
+        <a href="/tailwind/src/sign-in.html" class="block w-full py-4 bg-yellow-500 hover:bg-yellow-400 text-black font-bold text-sm tracking-widest uppercase rounded-xl text-center transition duration-300 shadow-lg shadow-yellow-500/20 hover:shadow-yellow-500/40 hover:-translate-y-0.5">
+          Create Account ✦
+        </a>
+
+        <!-- Divider -->
+        <div class="flex items-center gap-4">
+          <div class="flex-1 h-px bg-yellow-500/15"></div>
+          <span class="text-white/30 text-xs">or continue with</span>
+          <div class="flex-1 h-px bg-yellow-500/15"></div>
+        </div>
+
+        <!-- Social logins -->
+        <div class="grid grid-cols-2 gap-3">
+          <a href="https://www.bing.com/ck/a?!&&p=12a33c84f315c6f3525b6a9b633c6eff7cc7e9dc03810fb7db1c02597c43b177JmltdHM9MTc3OTU4MDgwMA&ptn=3&ver=2&hsh=4&fclid=1fa40d95-ec7d-689d-0ee3-1bf7e87d6628&u=a1aHR0cHM6Ly9tYWlsLmdvb2dsZS5jb20vbWFpbC91LzEv" class="flex items-center justify-center gap-2 py-3 bg-white/[0.04] border border-yellow-500/20 rounded-xl text-white/60 text-xs font-medium hover:border-yellow-500/40 hover:text-white transition duration-300">
+            <span class="text-base">G</span> Google
+          </a>
+          <a href="https://www.bing.com/ck/a?!&&p=05e77899b60d9a749bb702c06d848c6cacf9eb9de9a72dd5abd0cff4556e9bb8JmltdHM9MTc3OTU4MDgwMA&ptn=3&ver=2&hsh=4&fclid=1fa40d95-ec7d-689d-0ee3-1bf7e87d6628&u=a1aHR0cHM6Ly93d3cuZmFjZWJvb2suY29tLyUyM2ZiLw" class="flex items-center justify-center gap-2 py-3 bg-white/[0.04] border border-yellow-500/20 rounded-xl text-white/60 text-xs font-medium hover:border-yellow-500/40 hover:text-white transition duration-300">
+            <span class="text-base font-bold">f</span> Facebook
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Footer note -->
+      <p class="text-white/25 text-[10px] text-center mt-8 leading-relaxed">
+        © 2026 Nice-Xclusive Events Platform. All rights reserved.<br>
+        <a href="terms.html" class="hover:text-yellow-400 transition">Terms</a> ·
+        <a href="terms.html#privacy" class="hover:text-yellow-400 transition">Privacy</a> ·
+        <a href="Contact-us.html" class="hover:text-yellow-400 transition">Support</a>
+      </p>
+
+    </div>
+  </div>
+
+</body>
+</html>

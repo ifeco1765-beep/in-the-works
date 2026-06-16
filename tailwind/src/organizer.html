@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organizer Dashboard | Nice-Xclusive Events Platform</title>
+  <link rel="stylesheet" href="/tailwind/src/output.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+</head>
+
+<body class="relative min-h-screen bg-[#06030F] text-white overflow-x-hidden [font-family:'Montserrat',sans-serif]">
+
+  <!-- Background glow -->
+  <div class="fixed inset-0 pointer-events-none z-0 [background:radial-gradient(ellipse_70%_60%_at_15%_30%,rgba(80,20,120,0.35)_0%,transparent_65%),radial-gradient(ellipse_50%_50%_at_85%_70%,rgba(60,10,100,0.2)_0%,transparent_60%)]"></div>
+
+  <!-- Sidebar toggle (no JS) -->
+  <input type="checkbox" id="sidebar-toggle" class="hidden peer">
+
+  <div class="relative z-10 flex min-h-screen lg:grid lg:grid-cols-[256px_1fr]">
+
+    <!-- ── SIDEBAR ── -->
+    <aside class="w-64 min-h-screen bg-[#050816] border-r border-yellow-500/20 flex flex-col fixed top-0 left-0 h-full z-40 -translate-x-full lg:translate-x-0 lg:static lg:h-auto peer-checked:translate-x-0 transition-transform duration-300">
+
+      <!-- Logo -->
+      <div class="px-6 py-6 border-b border-yellow-500/20">
+        <a href="/tailwind/src/index.html" class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl border border-yellow-500 flex items-center justify-center bg-gradient-to-br from-yellow-400 to-yellow-700 shadow-md shadow-yellow-500/20">
+            <span class="[font-family:'Cinzel',serif] text-base font-bold text-black">NX</span>
+          </div>
+          <div>
+            <h1 class="[font-family:'Cinzel',serif] text-white text-sm font-semibold tracking-wide">Nice-Xclusive</h1>
+            <p class="text-yellow-500 text-[8px] tracking-[3px] uppercase">Events Platform</p>
+          </div>
+        </a>
+      </div>
+
+      <!-- Nav -->
+      <nav class="flex-1 px-3 py-6 space-y-1 overflow-y-auto">
+
+        <p class="[font-family:'Cinzel',serif] text-yellow-500/50 text-[9px] tracking-[0.3em] uppercase px-3 mb-3">Main</p>
+
+        <a href="organizer.html" class="flex items-center gap-3 px-3 py-3 rounded-xl text-sm font-medium bg-yellow-500/10 border-l-[3px] border-yellow-500 text-yellow-400 transition duration-200">
+          <span class="text-lg">🏠</span> Dashboard
+        </a>
+        <a href="event-details.html" class="flex items-center gap-3 px-3 py-3 rounded-xl text-sm font-medium text-white/60 hover:bg-yellow-500/10 hover:text-yellow-400 transition duration-200">
+          <span class="text-lg">🎪</span> My Events
+        </a>
+        <a href="/tailwind/src/Tickets.html" class="flex items-center gap-3 px-3 py-3 rounded-xl text-sm font-medium text-white/60 hover:bg-yellow-500/10 hover:text-yellow-400 transition duration-200">
+          <span class="text-lg">🎟️</span> Tickets
+        </a>
+        <a href="attendee.html" class="flex items-center gap-3 px-3 py-3 rounded-xl text-sm font-medium text-white/60 hover:bg-yellow-500/10 hover:text-yellow-400 transition duration-200">
+          <span class="text-lg">👥</span> Attendees
+        </a>
+        <a href="/tailwind/src/vendors.html" class="flex items-center gap-3 px-3 py-3 rounded-xl text-sm font-medium text-white/60 hover:bg-yellow-500/10 hover:text-yellow-400 transition duration-200">
+          <span class="text-lg">🤝</span> Vendors
+        </a>
+
+        <p class="[font-family:'Cinzel',serif] text-yellow-500/50 text-[9px] tracking-[0.3em] uppercase px-3 mt-6 mb-3">Finance</p>
+
+        <a href="revenue.html" class="flex items-center gap-3 px-3 py-3 rounded-xl text-sm font-medium text-white/60 hover:bg-yellow-500/10 hover:text-yellow-400 transition duration-200">
+          <span class="text-lg">💰</span> Revenue
+        </a>
+        <a href="/tailwind/src/payouts.html" class="flex items-center gap-3 px-3 py-3 rounded-xl text-sm font-medium text-white/60 hover:bg-yellow-500/10 hover:text-yellow-400 transition duration-200">
+          <span class="text-lg">💳</span> Payouts
+        </a>
+        <a href="/tailwind/src/analytics.html" class="flex items-center gap-3 px-3 py-3 rounded-xl text-sm font-medium text-white/60 hover:bg-yellow-500/10 hover:text-yellow-400 transition duration-200">
+          <span class="text-lg">📊</span> Analytics
+        </a>
+
+        <p class="[font-family:'Cinzel',serif] text-yellow-500/50 text-[9px] tracking-[0.3em] uppercase px-3 mt-6 mb-3">Account</p>
+
+        <a href="/tailwind/src/settings.html" class="flex items-center gap-3 px-3 py-3 rounded-xl text-sm font-medium text-white/60 hover:bg-yellow-500/10 hover:text-yellow-400 transition duration-200">
+          <span class="text-lg">https://cdn.jsdelivr.net/npm/remixicon@4.9.1/icons/System/settings-2-line.svg</span> Settings
+        </a>
+        <a href="/tailwind/src/notifications.html" class="flex items-center gap-3 px-3 py-3 rounded-xl text-sm font-medium text-white/60 hover:bg-yellow-500/10 hover:text-yellow-400 transition duration-200">
+          <span class="text-lg">🔔</span> Notifications
+          <span class="ml-auto bg-yellow-500 text-black text-[10px] font-bold rounded-full w-5 h-5 flex items-center justify-center">3</span>
+        </a>
+        <a href="/tailwind/src/sign-in.html" class="flex items-center gap-3 px-3 py-3 rounded-xl text-sm font-medium text-white/60 hover:bg-red-500/10 hover:text-red-400 transition duration-200">
+          <span class="text-lg">🚪</span> Logout
+        </a>
+      </nav>
+
+      <!-- User card -->
+      <div class="px-4 py-4 border-t border-yellow-500/20">
+        <div class="flex items-center gap-3 bg-white/[0.03] rounded-xl p-3">
+          <div class="w-9 h-9 rounded-full bg-gradient-to-br from-yellow-400 to-yellow-700 flex items-center justify-center [font-family:'Cinzel',serif] text-black text-sm font-bold">G</div>
+          <div class="flex-1 min-w-0">
+            <p class="text-white text-xs font-semibold truncate">Godwin</p>
+            <p class="text-white/40 text-[10px] truncate">Pro Organizer</p>
+          </div>
+          <span class="text-yellow-500 text-xs">✦</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ── MAIN CONTENT ── -->
+    <div class="flex-1 flex flex-col min-w-0 lg:pl-0 w-full overflow-hidden">
+
+      <!-- Top bar -->
+      <header class="sticky top-0 z-30 bg-[#06030F]/90 backdrop-blur-xl border-b border-yellow-500/20 px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-4">
+          <label for="sidebar-toggle" class="lg:hidden cursor-pointer text-yellow-500 text-2xl">☰</label>
+          <div>
+            <h2 class="[font-family:'Cinzel',serif] text-lg font-semibold text-white">Dashboard</h2>
+            <p class="text-white/40 text-xs">Welcome back, Godwin 👋</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="/tailwind/src/notifications.html" class="relative p-2 rounded-xl bg-white/[0.04] border border-yellow-500/20 hover:border-yellow-500/50 transition text-lg">
+            🔔
+            <span class="absolute top-1 right-1 w-2 h-2 bg-yellow-500 rounded-full"></span>
+          </a>
+          <a href="/tailwind/src/events.html" class="hidden sm:flex items-center gap-2 px-4 py-2 bg-yellow-500 hover:bg-yellow-400 text-black font-bold text-xs tracking-wider uppercase rounded-xl transition duration-300 shadow-md shadow-yellow-500/20">
+            + New Event
+          </a>
+        </div>
+      </header>
+
+      <!-- Page body -->
+      <main class="flex-1 px-6 py-8 overflow-y-auto">
+
+        <!-- Stats row -->
+        <div class="grid grid-cols-2 xl:grid-cols-4 gap-5 mb-8">
+
+          <div class="relative bg-white/[0.03] border border-yellow-500/20 rounded-2xl p-6 overflow-hidden hover:border-yellow-500/40 transition duration-300 before:absolute before:top-0 before:left-0 before:right-0 before:h-0.5 before:bg-gradient-to-r before:from-transparent before:via-yellow-500 before:to-transparent">
+            <p class="text-white/50 text-xs uppercase tracking-widest mb-3 [font-family:'Cinzel',serif]">Total Revenue</p>
+            <p class="[font-family:'Cinzel',serif] text-3xl font-bold mb-1 ">₦840k</p>
+            <p class="text-green-400 text-xs flex items-center gap-1">▲ 12% <span class="text-white/30">this month</span></p>
+            <div class="absolute bottom-4 right-5 text-4xl opacity-10">💰</div>
+          </div>
+
+          <div class="relative bg-white/[0.03] border border-yellow-500/20 rounded-2xl p-6 overflow-hidden hover:border-yellow-500/40 transition duration-300 before:absolute before:top-0 before:left-0 before:right-0 before:h-0.5 before:bg-gradient-to-r before:from-transparent before:via-yellow-500 before:to-transparent">
+            <p class="text-white/50 text-xs uppercase tracking-widest mb-3 [font-family:'Cinzel',serif]">Tickets Sold</p>
+            <p class="[font-family:'Cinzel',serif] text-3xl font-bold text-white mb-1">1,248</p>
+            <p class="text-green-400 text-xs flex items-center gap-1">▲ 8% <span class="text-white/30">this month</span></p>
+            <div class="absolute bottom-4 right-5 text-4xl opacity-10">🎟️</div>
+          </div>
+
+          <div class="relative bg-white/[0.03] border border-yellow-500/20 rounded-2xl p-6 overflow-hidden hover:border-yellow-500/40 transition duration-300 before:absolute before:top-0 before:left-0 before:right-0 before:h-0.5 before:bg-gradient-to-r before:from-transparent before:via-yellow-500 before:to-transparent">
+            <p class="text-white/50 text-xs uppercase tracking-widest mb-3 [font-family:'Cinzel',serif]">Active Events</p>
+            <p class="[font-family:'Cinzel',serif] text-3xl font-bold text-white mb-1">6</p>
+            <p class="text-yellow-400 text-xs flex items-center gap-1">● <span class="text-white/30">2 ending soon</span></p>
+            <div class="absolute bottom-4 right-5 text-4xl opacity-10">🎪</div>
+          </div>
+
+          <div class="relative bg-white/[0.03] border border-yellow-500/20 rounded-2xl p-6 overflow-hidden hover:border-yellow-500/40 transition duration-300 before:absolute before:top-0 before:left-0 before:right-0 before:h-0.5 before:bg-gradient-to-r before:from-transparent before:via-yellow-500 before:to-transparent">
+            <p class="text-white/50 text-xs uppercase tracking-widest mb-3 [font-family:'Cinzel',serif]">Attendees</p>
+            <p class="[font-family:'Cinzel',serif] text-3xl font-bold text-white mb-1">3,540</p>
+            <p class="text-green-400 text-xs flex items-center gap-1">▲ 5% <span class="text-white/30">this month</span></p>
+            <div class="absolute bottom-4 right-5 text-4xl opacity-10">👥</div>
+          </div>
+
+        </div>
+
+        <!-- Middle row -->
+        <div class="grid grid-cols-1 xl:grid-cols-3 gap-6 mb-8">
+
+          <!-- Events table -->
+          <div class="xl:col-span-2 bg-white/[0.03] border border-yellow-500/20 rounded-2xl overflow-hidden">
+            <div class="flex items-center justify-between px-6 py-5 border-b border-yellow-500/20">
+              <h3 class="[font-family:'Cinzel',serif] text-sm font-semibold text-white">My Events</h3>
+              <a href="/tailwind/src/event-details.html" class="text-yellow-400 text-xs hover:text-yellow-300 transition">View all →</a>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm">
+                <thead>
+                  <tr class="border-b border-yellow-500/10">
+                    <th class="text-left px-6 py-3 text-white/40 text-xs uppercase tracking-widest [font-family:'Cinzel',serif] font-normal">Event</th>
+                    <th class="text-left px-4 py-3 text-white/40 text-xs uppercase tracking-widest [font-family:'Cinzel',serif] font-normal">Date</th>
+                    <th class="text-left px-4 py-3 text-white/40 text-xs uppercase tracking-widest [font-family:'Cinzel',serif] font-normal">Tickets</th>
+                    <th class="text-left px-4 py-3 text-white/40 text-xs uppercase tracking-widest [font-family:'Cinzel',serif] font-normal">Revenue</th>
+                    <th class="text-left px-4 py-3 text-white/40 text-xs uppercase tracking-widest [font-family:'Cinzel',serif] font-normal">Status</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-yellow-500/10">
+                  <tr class="hover:bg-yellow-500/[0.03] transition">
+                    <td class="px-6 py-4">
+                      <p class="text-white font-medium text-xs">RegTech Conference 2026</p>
+                      <p class="text-white/40 text-[10px]">STATE HOUSE BANQUET HALL</p>
+                    </td>
+                    <td class="px-4 py-4 text-white/60 text-xs">Jun 15, 2026</td>
+                    <td class="px-4 py-4 text-white text-xs">342 / 500</td>
+                    <td class="px-4 py-4 text-yellow-400 text-xs font-semibold">₦342k</td>
+                    <td class="px-4 py-4"><span class="bg-green-500/15 text-green-400 text-[10px] px-2 py-1 rounded-full font-semibold">Active</span></td>
+                  </tr>
+                  <tr class="hover:bg-yellow-500/[0.03] transition">
+                    <td class="px-6 py-4">
+                      <p class="text-white font-medium text-xs">Summer Music Festival</p>
+                      <p class="text-white/40 text-[10px]">Amazon Event Center, Awka</p>
+                    </td>
+                    <td class="px-4 py-4 text-white/60 text-xs">May 24, 2026</td>
+                    <td class="px-4 py-4 text-white text-xs">300 / 300</td>
+                    <td class="px-4 py-4 text-yellow-400 text-xs font-semibold">₦250k</td>
+                    <td class="px-4 py-4"><span class="bg-yellow-500/15 text-yellow-400 text-[10px] px-2 py-1 rounded-full font-semibold">Sold Out</span></td>
+                  </tr>
+                  <tr class="hover:bg-yellow-500/[0.03] transition">
+                    <td class="px-6 py-4">
+                      <p class="text-white font-medium text-xs">Web Dev Workshop</p>
+                      <p class="text-white/40 text-[10px]">Awka, Anambra State</p>
+                    </td>
+                    <td class="px-4 py-4 text-white/60 text-xs">Jun 30, 2026</td>
+                    <td class="px-4 py-4 text-white text-xs">88 / 250</td>
+                    <td class="px-4 py-4 text-yellow-400 text-xs font-semibold">₦88k</td>
+                    <td class="px-4 py-4"><span class="bg-blue-500/15 text-blue-400 text-[10px] px-2 py-1 rounded-full font-semibold">Upcoming</span></td>
+                  </tr>
+                  <tr class="hover:bg-yellow-500/[0.03] transition">
+                    <td class="px-6 py-4">
+                      <p class="text-white font-medium text-xs">AI Summit 2026</p>
+                      <p class="text-white/40 text-[10px]">Lagos, Nigeria</p>
+                    </td>
+                    <td class="px-4 py-4 text-white/60 text-xs">Jul 20, 2026</td>
+                    <td class="px-4 py-4 text-white text-xs">120 / 400</td>
+                    <td class="px-4 py-4 text-yellow-400 text-xs font-semibold">₦160k</td>
+                    <td class="px-4 py-4"><span class="bg-blue-500/15 text-blue-400 text-[10px] px-2 py-1 rounded-full font-semibold">Upcoming</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Quick Actions + Notifications -->
+          <div class="flex flex-col gap-5">
+
+            <div class="bg-white/[0.03] border border-yellow-500/20 rounded-2xl p-6">
+              <h3 class="[font-family:'Cinzel',serif] text-sm font-semibold text-white mb-5">Quick Actions</h3>
+              <div class="space-y-3">
+                <a href="/tailwind/src/events.html" class="flex items-center gap-3 w-full px-4 py-3 bg-yellow-500 hover:bg-yellow-400 text-black font-bold text-xs tracking-wider uppercase rounded-xl transition duration-300">
+                  <span>+</span> Create New Event
+                </a>
+                <a href="/tailwind/src/export-report.html" class="flex items-center gap-3 w-full px-4 py-3 bg-white/[0.04] border border-yellow-500/20 text-white/70 hover:border-yellow-500/50 hover:text-yellow-400 text-xs rounded-xl transition duration-300">
+                  <span>📤</span> Export Reports
+                </a>
+                <a href="/tailwind/src/request-payout.html" class="flex items-center gap-3 w-full px-4 py-3 bg-white/[0.04] border border-yellow-500/20 text-white/70 hover:border-yellow-500/50 hover:text-yellow-400 text-xs rounded-xl transition duration-300">
+                  <span>💳</span> Request Payout
+                </a>
+                <a href="/tailwind/src/Contact-us.html" class="flex items-center gap-3 w-full px-4 py-3 bg-white/[0.04] border border-yellow-500/20 text-white/70 hover:border-yellow-500/50 hover:text-yellow-400 text-xs rounded-xl transition duration-300">
+                  <span>🎧</span> Contact Support
+                </a>
+              </div>
+            </div>
+
+            <div class="bg-white/[0.03] border border-yellow-500/20 rounded-2xl p-6 flex-1">
+              <div class="flex items-center justify-between mb-5">
+                <h3 class="[font-family:'Cinzel',serif] text-sm font-semibold text-white">Notifications</h3>
+                <span class="bg-yellow-500 text-black text-[10px] font-bold rounded-full px-2 py-0.5">3 new</span>
+              </div>
+              <div class="space-y-4">
+                <div class="flex items-start gap-3">
+                  <div class="w-8 h-8 min-w-[32px] rounded-full bg-green-500/15 flex items-center justify-center text-sm">✅</div>
+                  <div>
+                    <p class="text-white text-xs font-medium">Ticket sold — RegTech</p>
+                    <p class="text-white/40 text-[10px]">2 minutes ago</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div class="w-8 h-8 min-w-[32px] rounded-full bg-yellow-500/15 flex items-center justify-center text-sm">💬</div>
+                  <div>
+                    <p class="text-white text-xs font-medium">New attendee message</p>
+                    <p class="text-white/40 text-[10px]">18 minutes ago</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div class="w-8 h-8 min-w-[32px] rounded-full bg-blue-500/15 flex items-center justify-center text-sm">🎟️</div>
+                  <div>
+                    <p class="text-white text-xs font-medium">Music Festival sold out!</p>
+                    <p class="text-white/40 text-[10px]">1 hour ago</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div class="w-8 h-8 min-w-[32px] rounded-full bg-purple-500/15 flex items-center justify-center text-sm">📊</div>
+                  <div>
+                    <p class="text-white text-xs font-medium">Monthly report ready</p>
+                    <p class="text-white/40 text-[10px]">3 hours ago</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Bottom row -->
+        <div class="grid grid-cols-1 xl:grid-cols-2 gap-6 mb-8">
+
+          <!-- Ticket sales progress -->
+          <div class="bg-white/[0.03] border border-yellow-500/20 rounded-2xl p-6">
+            <div class="flex items-center justify-between mb-6">
+              <h3 class="[font-family:'Cinzel',serif] text-sm font-semibold text-white">Ticket Sales Progress</h3>
+              <span class="text-white/40 text-xs">May 2026</span>
+            </div>
+            <div class="space-y-5">
+              <div>
+                <div class="flex justify-between text-xs mb-2">
+                  <span class="text-white/70">RegTech Conference</span>
+                  <span class="text-yellow-400 font-semibold">342 / 500 <span class="text-white/40">(68%)</span></span>
+                </div>
+                <div class="w-full h-2 bg-white/[0.06] rounded-full overflow-hidden">
+                  <div class="h-full w-[68%] bg-gradient-to-r from-yellow-500 to-yellow-300 rounded-full"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs mb-2">
+                  <span class="text-white/70">Summer Music Festival</span>
+                  <span class="text-green-400 font-semibold">500 / 500 <span class="text-white/40">(100%)</span></span>
+                </div>
+                <div class="w-full h-2 bg-white/[0.06] rounded-full overflow-hidden">
+                  <div class="h-full w-full bg-gradient-to-r from-green-500 to-green-300 rounded-full"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs mb-2">
+                  <span class="text-white/70">Web Dev Workshop</span>
+                  <span class="text-blue-400 font-semibold">88 / 200 <span class="text-white/40">(44%)</span></span>
+                </div>
+                <div class="w-full h-2 bg-white/[0.06] rounded-full overflow-hidden">
+                  <div class="h-full w-[44%] bg-gradient-to-r from-blue-500 to-blue-300 rounded-full"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs mb-2">
+                  <span class="text-white/70">AI Summit 2026</span>
+                  <span class="text-purple-400 font-semibold">120 / 400 <span class="text-white/40">(30%)</span></span>
+                </div>
+                <div class="w-full h-2 bg-white/[0.06] rounded-full overflow-hidden">
+                  <div class="h-full w-[30%] bg-gradient-to-r from-purple-500 to-purple-300 rounded-full"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Recent attendees -->
+          <div class="bg-white/[0.03] border border-yellow-500/20 rounded-2xl p-6">
+            <div class="flex items-center justify-between mb-6">
+              <h3 class="[font-family:'Cinzel',serif] text-sm font-semibold text-white">Recent Attendees</h3>
+              <a href="/tailwind/src/attendee.html" class="text-yellow-400 text-xs hover:text-yellow-300 transition">View all →</a>
+            </div>
+            <div class="space-y-4">
+              <div class="flex items-center gap-4">
+                <div class="w-9 h-9 rounded-full bg-gradient-to-br from-yellow-400 to-orange-500 flex items-center justify-center [font-family:'Cinzel',serif] text-black text-xs font-bold">RU</div>
+                <div class="flex-1 min-w-0">
+                  <p class="text-white text-xs font-medium truncate">Ruth Ukamaka</p>
+                  <p class="text-white/40 text-[10px]">RegTech Conference · VIP</p>
+                </div>
+                <span class="text-yellow-400 text-xs font-semibold">₦15,000</span>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-9 h-9 rounded-full bg-gradient-to-br from-blue-400 to-purple-500 flex items-center justify-center [font-family:'Cinzel',serif] text-white text-xs font-bold">ME</div>
+                <div class="flex-1 min-w-0">
+                  <p class="text-white text-xs font-medium truncate">Micheal Eze</p>
+                  <p class="text-white/40 text-[10px]">Music Festival · Regular</p>
+                </div>
+                <span class="text-yellow-400 text-xs font-semibold">₦5,000</span>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-9 h-9 rounded-full bg-gradient-to-br from-green-400 to-teal-500 flex items-center justify-center [font-family:'Cinzel',serif] text-black text-xs font-bold">LU</div>
+                <div class="flex-1 min-w-0">
+                  <p class="text-white text-xs font-medium truncate">Lucy Uzoma</p>
+                  <p class="text-white/40 text-[10px]">Web Dev Workshop · Early Bird</p>
+                </div>
+                <span class="text-yellow-400 text-xs font-semibold">₦8,000</span>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-9 h-9 rounded-full bg-gradient-to-br from-pink-400 to-red-500 flex items-center justify-center [font-family:'Cinzel',serif] text-white text-xs font-bold">IK</div>
+                <div class="flex-1 min-w-0">
+                  <p class="text-white text-xs font-medium truncate">Ifeanyi Kelvin</p>
+                  <p class="text-white/40 text-[10px]">RegTech Conference · Regular</p>
+                </div>
+                <span class="text-yellow-400 text-xs font-semibold">₦10,000</span>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-9 h-9 rounded-full bg-gradient-to-br from-yellow-500 to-amber-600 flex items-center justify-center [font-family:'Cinzel',serif] text-black text-xs font-bold">AE</div>
+                <div class="flex-1 min-w-0">
+                  <p class="text-white text-xs font-medium truncate">Amara Ejiro</p>
+                  <p class="text-white/40 text-[10px]">AI Summit · Early Bird</p>
+                </div>
+                <span class="text-yellow-400 text-xs font-semibold">₦12,000</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Revenue summary -->
+        <div class="bg-yellow-500/10 border border-yellow-500/25 rounded-2xl p-8 relative overflow-hidden before:absolute before:top-0 before:left-0 before:right-0 before:h-px before:bg-gradient-to-r before:from-transparent before:via-yellow-500 before:to-transparent">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div>
+              <p class="[font-family:'Cinzel',serif] text-yellow-500/60 text-[10px] tracking-widest uppercase mb-2">Total Earned</p>
+              <p class="[font-family:'Cinzel',serif] text-2xl font-bold ">₦840,000</p>
+            </div>
+            <div>
+              <p class="[font-family:'Cinzel',serif] text-yellow-500/60 text-[10px] tracking-widest uppercase mb-2">Pending Payout</p>
+              <p class="[font-family:'Cinzel',serif] text-2xl font-bold text-white">₦320,000</p>
+            </div>
+            <div>
+              <p class="[font-family:'Cinzel',serif] text-yellow-500/60 text-[10px] tracking-widest uppercase mb-2">Withdrawn</p>
+              <p class="[font-family:'Cinzel',serif] text-2xl font-bold text-white">₦520,000</p>
+            </div>
+            <div class="flex items-end">
+              <a href="/tailwind/src/request-payout.html" class="w-full py-3 bg-yellow-500 hover:bg-yellow-400 text-black font-bold text-xs tracking-widest uppercase rounded-xl text-center transition duration-300 shadow-md shadow-yellow-500/20">
+                💳 Request Payout
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-12 text-yellow-500/20 text-lg tracking-[8px]">— ✦ —</div>
+
+      </main>
+    </div>
+  </div>
+
+</body>
+</html>

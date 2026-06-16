@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ticket Purchase | Nice-Xclusive Events Platform</title>
+  <link rel="stylesheet" href="/tailwind/src/output.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="relative min-h-screen bg-[#06030F] text-white overflow-x-hidden font-sans">
+
+  <!-- Background glow -->
+  <div class="fixed inset-0 pointer-events-none z-0 [background:radial-gradient(ellipse_70%_60%_at_20%_40%,rgba(80,20,120,0.4)_0%,transparent_65%),radial-gradient(ellipse_50%_50%_at_80%_70%,rgba(60,10,100,0.25)_0%,transparent_60%)]"></div>
+
+  <!-- NAVBAR -->
+  <header class="relative z-50">
+    <nav class="w-full bg-[#050816]/90 backdrop-blur-xl border-b border-yellow-500/20 sticky top-0 left-0 z-50 transition-all duration-300">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="flex items-center justify-between h-20">
+
+          <div class="flex items-center gap-3">
+            <div class="w-14 h-14 rounded-xl border border-yellow-500 flex items-center justify-center bg-gradient-to-br from-yellow-400 to-yellow-700 shadow-lg shadow-yellow-500/20">
+              <h1 class="[font-:'Cinzel',serif] text-2xl font-bold text-black">NX</h1>
+            </div>
+            <div>
+              <h1 class="[font-family:'Cinzel',serif] text-white text-xl font-semibold tracking-wide">Nice-Xclusive</h1>
+              <p class="text-yellow-500 text-xs tracking-[4px] uppercase">Events Platform</p>
+            </div>
+          </div>
+
+          <ul class="hidden lg:flex items-center gap-10 text-white font-medium text-sm">
+            <li><a href="/tailwind/src/index.html" class="hover:text-yellow-400 transition duration-300 [font-family:'Cinzel',serif]">Home</a></li>
+            <li><a href="/tailwind/src/Aboutus.html" class="hover:text-yellow-400 transition duration-300 [font-family:'Cinzel',serif]">About Us</a></li>
+            <li><a href="/tailwind/src/event-details.html" class="hover:text-yellow-400 transition duration-300 [font-'Cinzel',serif]">Events</a></li>
+            <li><a href="/tailwind/src/Services.html" class="hover:text-yellow-400 transition duration-300 [font-'Cinzel',serif]">Services</a></li>
+            <li><a href="/tailwind/src/Tickets.html" class="text-yellow-400 border-b border-yellow-400 pb-0.5 [font-family:'Cinzel',serif]">Tickets</a></li>
+            <li><a href="/tailwind/src/organizer.html" class="hover:text-yellow-400 transition duration-300 [font-'Cinzel',serif]">Organizers</a></li>
+            <li><a href="/tailwind/src/Contact-us.html" class="hover:text-yellow-400 transition duration-300 [font-'Cinzel',serif]">Contact</a></li>
+          </ul>
+
+          <div class="hidden lg:flex items-center gap-4">
+            <a href="/tailwind/src/sign-in.html" class="px-5 py-2.5 border border-yellow-500 text-yellow-400 rounded-xl hover:bg-yellow-500 hover:text-black transition duration-300 [font-'Cinzel',serif] text-sm">Sign In</a>
+            <a href="/tailwind/src/sign-up.html" class="px-5 py-2.5 bg-yellow-500 text-black font-semibold rounded-xl hover:bg-yellow-400 transition duration-300 shadow-lg shadow-yellow-500/30 [font-family:'Cinzel',serif] text-sm">Create Account</a>
+          </div>
+
+          <label for="mob-nav" class="lg:hidden text-yellow-500 text-3xl cursor-pointer"><i class="ri-menu-line"></i></label>
+        </div>
+      </div>
+
+      <input type="checkbox" id="mob-nav" class="hidden peer">
+      <div class="hidden peer-checked:block lg:hidden bg-[#0b1023] border-t border-yellow-500/20">
+        <ul class="flex flex-col p-6 gap-5 text-white font-medium">
+          <li><a href="index.html" class="hover:text-yellow-400 [font-family:'Cinzel',serif] text-sm">Home</a></li>
+          <li><a href="Aboutus.html" class="hover:text-yellow-400 [font-family:'Cinzel',serif] text-sm">About Us</a></li>
+          <li><a href="/tailwind/src/event-details.html" class="hover:text-yellow-400 [font-family:'Cinzel',serif] text-sm">Events</a></li>
+          <li><a href="Services.html" class="hover:text-yellow-400 [font-family:'Cinzel',serif] text-sm">Services</a></li>
+          <li><a href="/tailwind/src/Tickets.html" class="text-yellow-400 [font-family:'Cinzel',serif] text-sm">Tickets</a></li>
+          <li><a href="/tailwind/src/organizer.html" class="hover:text-yellow-400 [font-family:'Cinzel',serif] text-sm">Organizers</a></li>
+          <li><a href="Contact-us.html" class="hover:text-yellow-400 [font-family:'Cinzel',serif] text-sm">Contact</a></li>
+          <div class="flex flex-col gap-3 pt-4">
+            <a href="/tailwind/src/sign-in.html" class="w-full py-3 border border-yellow-500 text-yellow-400 rounded-xl text-center [font-family:'Cinzel',serif] text-sm">Sign In</a>
+            <a href="/tailwind/src/sign-up.html" class="w-full py-3 bg-yellow-500 text-black font-semibold rounded-xl text-center [font-family:'Cinzel',serif] text-sm">Create Account</a>
+          </div>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 py-16 space-y-10">
+
+    <!-- Page Header -->
+    <div class="text-center mb-10">
+      <div class="inline-flex items-center gap-3 mb-4">
+        <span class="w-9 h-px bg-yellow-500 block"></span>
+        <span class="[font-family:'Cinzel',serif] text-yellow-500 text-[10px] font-semibold tracking-[0.4em] uppercase">Secure Booking</span>
+        <span class="w-9 h-px bg-yellow-500 block"></span>
+      </div>
+      <h1 class="[font-'Cinzel',serif] text-4xl lg:text-5xl font-bold  mb-3">
+        Complete Your Purchase
+      </h1>
+      <p class="[font-family:'Cormorant_Garamond',serif] text-white/50 text-lg font-light">Review your booking and confirm your ticket purchase with confidence.</p>
+    </div>
+
+    <!-- MAIN PURCHASE SECTION -->
+    
+
+    <section class="relative bg-white/[0.03] border border-yellow-500/20 rounded-3xl overflow-hidden before:absolute before:top-0 before:left-0 before:right-0 before:h-0.5 before:bg-gradient-to-r before:from-transparent before:via-yellow-500 before:to-transparent">
+      <div class="grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-0">
+
+        <!-- LEFT: Main content (Passenger + Payment) -->
+        <div class="p-8 lg:p-10 border-b lg:border-b-0 lg:border-r border-yellow-500/20">
+
+          <!-- 1. Event Summary (MOST IMPORTANT - show first) -->
+          <div class="flex items-center gap-3 mb-8">
+            <div class="w-10 h-10 rounded-xl bg-yellow-500/10 border border-yellow-500/20 flex items-center justify-center">
+              <i class="ri-shopping-cart-2-line text-yellow-400"></i>
+            </div>
+            <div>
+              <p class="[font-family:'Cinzel',serif] text-yellow-500 text-[10px] tracking-widest uppercase">Booking Summary</p>
+              <h2 class="[font-family:'Cinzel',serif] text-2xl font-bold text-white">Your Selected Event</h2>
+            </div>
+          </div>
+
+          <!-- Event Card -->
+          <div class="relative bg-white/[0.04] border border-yellow-500/20 rounded-2xl p-6 mb-8 overflow-hidden">
+            <div class="flex items-center gap-5 mb-5">
+              <img src="https://res.cloudinary.com/tix-africa/image/upload/f_webp,fl_lossy,q_70/v1764680810/zrtetj2mhs3ixflh9wim.webp"
+                alt="Event thumbnail"
+                class="w-20 h-20 rounded-2xl object-cover border border-yellow-500/20" />
+              <div class="flex-1 min-w-0">
+                <span class="inline-block bg-yellow-500/10 border border-yellow-500/20 text-yellow-400 text-[10px] [font-family:'Cinzel',serif] tracking-widest uppercase px-3 py-1 rounded-full mb-2">Tech Event</span>
+                <h3 class="[font-family:'Cinzel',serif] text-lg font-bold text-white leading-tight">REGTECHAFRICA Conference & EXPO 2026</h3>
+                <p class="text-white/50 text-xs mt-1">📍 STATE HOUSE BANQUET HALL</p>
+                <p class="text-white/50 text-xs">📅 June 15, 2026</p>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-white/[0.04] border border-yellow-500/15 rounded-xl p-4">
+                <p class="[font-family:'Cinzel',serif] text-yellow-500/70 text-[10px] tracking-widest uppercase mb-1">Quantity</p>
+                <p class="[font-family:'Cinzel',serif] text-white font-semibold text-lg">2 Tickets</p>
+              </div>
+              <div class="bg-white/[0.04] border border-yellow-500/15 rounded-xl p-4">
+                <p class="[font-family:'Cinzel',serif] text-yellow-500/70 text-[10px] tracking-widest uppercase mb-1">Ticket Price</p>
+                <p class="[font-family:'Cinzel',serif] font-semibold text-lg [background:linear-gradient(135deg,#F0C040,#C9A84C)] [background-clip:text] [-webkit-background-clip:text] [-webkit-text-fill-color:transparent]">₦100,000 each</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Passenger Info (WHO is buying) -->
+          <div class="mb-8">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-8 h-8 rounded-lg bg-yellow-500/10 border border-yellow-500/20 flex items-center justify-center">
+                <i class="ri-user-line text-yellow-400 text-sm"></i>
+              </div>
+              <h4 class="[font-family:'Cinzel',serif] text-base font-semibold text-white">Attendee Information</h4>
+            </div>
+            <div class="space-y-4">
+              <div class="flex flex-col gap-2">
+                <label class="[font-family:'Cinzel',serif] text-yellow-500 text-[10px] font-semibold tracking-widest uppercase">Full Name</label>
+                <input type="text" placeholder="John Doe"
+                  class="w-full px-4 py-3.5 bg-white/[0.04] border border-yellow-500/20 rounded-xl text-white text-sm placeholder-white/25 focus:outline-none focus:border-yellow-500 focus:bg-yellow-500/[0.05] transition duration-300" />
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="flex flex-col gap-2">
+                  <label class="[font-family:'Cinzel',serif] text-yellow-500 text-[10px] font-semibold tracking-widest uppercase">Email Address</label>
+                  <input type="email" placeholder="you@example.com"
+                    class="w-full px-4 py-3.5 bg-white/[0.04] border border-yellow-500/20 rounded-xl text-white text-sm placeholder-white/25 focus:outline-none focus:border-yellow-500 focus:bg-yellow-500/[0.05] transition duration-300" />
+                </div>
+                <div class="flex flex-col gap-2">
+                  <label class="[font-family:'Cinzel',serif] text-yellow-500 text-[10px] font-semibold tracking-widest uppercase">Phone Number</label>
+                  <input type="tel" placeholder="+234 800 000 0000"
+                    class="w-full px-4 py-3.5 bg-white/[0.04] border border-yellow-500/20 rounded-xl text-white text-sm placeholder-white/25 focus:outline-none focus:border-yellow-500 focus:bg-yellow-500/[0.05] transition duration-300" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Payment Info (HOW they pay) -->
+          <div>
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-8 h-8 rounded-lg bg-yellow-500/10 border border-yellow-500/20 flex items-center justify-center">
+                <i class="ri-bank-card-line text-yellow-400 text-sm"></i>
+              </div>
+              <h4 class="[font-family:'Cinzel',serif] text-base font-semibold text-white">Payment Details</h4>
+            </div>
+            <div class="space-y-4">
+              <div class="flex flex-col gap-2">
+                <label class="[font-family:'Cinzel',serif] text-yellow-500 text-[10px] font-semibold tracking-widest uppercase">Cardholder Name</label>
+                <input type="text" placeholder="Name on card"
+                  class="w-full px-4 py-3.5 bg-white/[0.04] border border-yellow-500/20 rounded-xl text-white text-sm placeholder-white/25 focus:outline-none focus:border-yellow-500 focus:bg-yellow-500/[0.05] transition duration-300" />
+              </div>
+              <div class="flex flex-col gap-2">
+                <label class="[font-family:'Cinzel',serif] text-yellow-500 text-[10px] font-semibold tracking-widest uppercase">Card Number</label>
+                <input type="text" placeholder="0000 0000 0000 0000"
+                  class="w-full px-4 py-3.5 bg-white/[0.04] border border-yellow-500/20 rounded-xl text-white text-sm placeholder-white/25 focus:outline-none focus:border-yellow-500 focus:bg-yellow-500/[0.05] transition duration-300" />
+              </div>
+              <div class="grid grid-cols-2 gap-4">
+                <div class="flex flex-col gap-2">
+                  <label class="[font-family:'Cinzel',serif] text-yellow-500 text-[10px] font-semibold tracking-widest uppercase">Expiry Date</label>
+                  <input type="text" placeholder="MM / YY"
+                    class="w-full px-4 py-3.5 bg-white/[0.04] border border-yellow-500/20 rounded-xl text-white text-sm placeholder-white/25 focus:outline-none focus:border-yellow-500 focus:bg-yellow-500/[0.05] transition duration-300" />
+                </div>
+                <div class="flex flex-col gap-2">
+                  <label class="[font-family:'Cinzel',serif] text-yellow-500 text-[10px] font-semibold tracking-widest uppercase">CVV</label>
+                  <input type="text" placeholder="• • •"
+                    class="w-full px-4 py-3.5 bg-white/[0.04] border border-yellow-500/20 rounded-xl text-white text-sm placeholder-white/25 focus:outline-none focus:border-yellow-500 focus:bg-yellow-500/[0.05] transition duration-300" />
+                </div>
+              </div>
+              <!-- Payment methods -->
+              <div class="flex items-center gap-3 pt-2">
+                <span class="[font-family:'Cinzel',serif] text-white/30 text-[10px] uppercase tracking-widest">Also pay with</span>
+                <span class="px-3 py-1 bg-white/[0.05] border border-yellow-500/20 rounded-lg text-yellow-400 text-[10px] [font-family:'Cinzel',serif]">Paystack</span>
+                <span class="px-3 py-1 bg-white/[0.05] border border-yellow-500/20 rounded-lg text-yellow-400 text-[10px] [font-family:'Cinzel',serif]">Flutterwave</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- RIGHT: Order Summary + Confirm (sticky sidebar) -->
+        <aside class="p-8 lg:p-10 bg-yellow-500/[0.04]">
+
+          <!-- Order total (MOST CRITICAL - shown at top of sidebar) -->
+          <div class="mb-6">
+            <div class="inline-flex items-center gap-3 mb-4">
+              <span class="w-6 h-px bg-yellow-500 block"></span>
+              <span class="[font-family:'Cinzel',serif] text-yellow-500 text-[10px] font-semibold tracking-[0.4em] uppercase">Order Total</span>
+            </div>
+            <h3 class="[font-family:'Cinzel',serif] text-2xl font-bold text-white mb-1">Confirm Purchase</h3>
+            <p class="[font-family:'Cormorant_Garamond',serif] text-white/50 text-base font-light">Review your order before confirming payment.</p>
+          </div>
+
+          <!-- Price breakdown -->
+          <div class="space-y-3 mb-6">
+            <div class="flex items-center justify-between py-3 border-b border-yellow-500/10">
+              <p class="[font-family:'Cinzel',serif] text-white/60 text-xs">2 × VIP Tickets</p>
+              <p class="[font-family:'Cinzel',serif] text-white text-sm font-semibold">₦200,000</p>
+            </div>
+            <div class="flex items-center justify-between py-3 border-b border-yellow-500/10">
+              <p class="[font-family:'Cinzel',serif] text-white/60 text-xs">Service Fee</p>
+              <p class="[font-family:'Cinzel',serif] text-white text-sm font-semibold">₦10,000</p>
+            </div>
+            <div class="flex items-center justify-between py-3 border-b border-yellow-500/10">
+              <p class="[font-family:'Cinzel',serif] text-white/60 text-xs">Processing Fee</p>
+              <p class="[font-family:'Cinzel',serif] text-white text-sm font-semibold">₦0</p>
+            </div>
+            <div class="flex items-center justify-between py-4 bg-yellow-500/10 border border-yellow-500/20 rounded-xl px-4">
+              <p class="[font-family:'Cinzel',serif] text-yellow-400 text-sm font-semibold">Total Amount</p>
+              <p class="[font-family:'Cinzel',serif] text-2xl font-bold [background:linear-gradient(135deg,#F0C040,#C9A84C)] [background-clip:text] [-webkit-background-clip:text] [-webkit-text-fill-color:transparent]">₦210,000</p>
+            </div>
+          </div>
+
+          <!-- What's included -->
+          <div class="bg-white/[0.03] border border-yellow-500/15 rounded-2xl p-5 mb-6">
+            <p class="[font-family:'Cinzel',serif] text-yellow-500 text-[10px] tracking-widest uppercase mb-3">What's Included</p>
+            <div class="space-y-2">
+              <div class="flex items-center gap-2 text-white/60 text-xs">
+                <span class="text-yellow-500 text-xs">✦</span> QR Code e-ticket via email
+              </div>
+              <div class="flex items-center gap-2 text-white/60 text-xs">
+                <span class="text-yellow-500 text-xs">✦</span> VIP access & priority entry
+              </div>
+              <div class="flex items-center gap-2 text-white/60 text-xs">
+                <span class="text-yellow-500 text-xs">✦</span> Event program & networking
+              </div>
+              <div class="flex items-center gap-2 text-white/60 text-xs">
+                <span class="text-yellow-500 text-xs">✦</span> 150 reward points earned
+              </div>
+            </div>
+          </div>
+
+          <!-- Confirm button -->
+          <button class="w-full py-4 bg-yellow-500 hover:bg-yellow-400 text-black font-bold text-sm tracking-widest uppercase rounded-xl transition duration-300 shadow-lg shadow-yellow-500/20 hover:shadow-yellow-500/40 hover:-translate-y-0.5 [font-:'Cinzel',serif] cursor-pointer mb-4">
+            ✦ Confirm Payment
+          </button>
+
+          <!-- Security note -->
+          <div class="flex items-center justify-center gap-2 text-white/30 text-[10px]">
+            <i class="ri-shield-check-line text-yellow-500/50"></i>
+            <span>256-bit SSL encryption · Secured by Paystack</span>
+          </div>
+
+        </aside>
+      </div>
+    </section>
+
+    <!-- 4. Seat Selection (least critical - shown last) -->
+    <section class="relative bg-white/[0.03] border border-yellow-500/20 rounded-3xl p-8 lg:p-10 overflow-hidden before:absolute before:top-0 before:left-0 before:right-0 before:h-0.5 before:bg-gradient-to-r before:from-transparent before:via-yellow-500 before:to-transparent">
+
+      <div class="flex items-center gap-3 mb-3">
+        <div class="w-10 h-10 rounded-xl bg-yellow-500/10 border border-yellow-500/20 flex items-center justify-center">
+          <i class="ri-map-pin-line text-yellow-400"></i>
+        </div>
+        <div>
+          <h3 class="[font-family:'Cinzel',serif] text-yellow-400 text-xs tracking-widest uppercase">▲ Stage</span>
+        </div>
+      </div>
+
+      <!-- Seats grid -->
+      <div class="grid grid-cols-10 gap-2 mb-6">
+        <!-- Row A -->
+        <div class="col-span-10 flex items-center gap-1 mb-1">
+          <span class="[font-family:'Cinzel',serif] text-white/20 text-[10px] w-4">A</span>
+          <div class="flex-1 grid grid-cols-10 gap-2">
+            <div class="h-9 rounded-xl bg-yellow-500/20 border border-yellow-500/40 flex items-center justify-center cursor-pointer hover:bg-yellow-500/40 transition">
+              <span class="text-yellow-400 text-[9px]">A1</span>
+            </div>
+            <div class="h-9 rounded-xl bg-yellow-500/20 border border-yellow-500/40 flex items-center justify-center cursor-pointer hover:bg-yellow-500/40 transition">
+              <span class="text-yellow-400 text-[9px]">A2</span>
+            </div>
+            <div class="h-9 rounded-xl bg-yellow-500 border border-yellow-600 flex items-center justify-center cursor-pointer">
+              <span class="text-black text-[9px] font-bold">A3</span>
+            </div>
+            <div class="h-9 rounded-xl bg-yellow-500 border border-yellow-600 flex items-center justify-center cursor-pointer">
+              <span class="text-black text-[9px] font-bold">A4</span>
+            </div>
+            <div class="h-9 rounded-xl bg-white/[0.15] border border-white/10 flex items-center justify-center cursor-not-allowed">
+              <span class="text-white/30 text-[9px]">A5</span>
+            </div>
+            <div class="h-9 rounded-xl bg-white/[0.04] border border-yellow-500/20 flex items-center justify-center cursor-pointer hover:bg-yellow-500/20 transition">
+              <span class="text-white/50 text-[9px]">A6</span>
+            </div>
+            <div class="h-9 rounded-xl bg-yellow-500/20 border border-yellow-500/40 flex items-center justify-center cursor-pointer hover:bg-yellow-500/40 transition">
+              <span class="text-yellow-400 text-[9px]">A7</span>
+            </div>
+            <div class="h-9 rounded-xl bg-white/[0.04] border border-yellow-500/20 flex items-center justify-center cursor-pointer hover:bg-yellow-500/20 transition">
+              <span class="text-white/50 text-[9px]">A8</span>
+            </div>
+            <div class="h-9 rounded-xl bg-white/[0.15] border border-white/10 flex items-center justify-center cursor-not-allowed">
+              <span class="text-white/30 text-[9px]">A9</span>
+            </div>
+            <div class="h-9 rounded-xl bg-white/[0.04] border border-yellow-500/20 flex items-center justify-center cursor-pointer hover:bg-yellow-500/20 transition">
+              <span class="text-white/50 text-[9px]">A10</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row B -->
+        <div class="col-span-10 flex items-center gap-1 mb-1">
+          <span class="[font-family:'Cinzel',serif] text-white/20 text-[10px] w-4">B</span>
+          <div class="flex-1 grid grid-cols-10 gap-2">
+            <div class="h-9 rounded-xl bg-white/[0.04] border border-yellow-500/20 flex items-center justify-center cursor-pointer hover:bg-yellow-500/20 transition"><span class="text-white/50 text-[9px]">B1</span></div>
+            <div class="h-9 rounded-xl bg-white/[0.15] border border-white/10 flex items-center justify-center cursor-not-allowed"><span class="text-white/30 text-[9px]">B2</span></div>
+            <div class="h-9 rounded-xl bg-white/[0.04] border border-yellow-500/20 flex items-center justify-center cursor-pointer hover:bg-yellow-500/20 transition"><span class="text-white/50 text-[9px]">B3</span></div>
+            <div class="h-9 rounded-xl bg-yellow-500/20 border border-yellow-500/40 flex items-center justify-center cursor-pointer hover:bg-yellow-500/40 transition"><span class="text-yellow-400 text-[9px]">B4</span></div>
+            <div class="h-9 rounded-xl bg-white/[0.04] border border-yellow-500/20 flex items-center justify-center cursor-pointer hover:bg-yellow-500/20 transition"><span class="text-white/50 text-[9px]">B5</span></div>
+            <div class="h-9 rounded-xl bg-white/[0.15] border border-white/10 flex items-center justify-center cursor-not-allowed"><span class="text-white/30 text-[9px]">B6</span></div>
+            <div class="h-9 rounded-xl bg-white/[0.04] border border-yellow-500/20 flex items-center justify-center cursor-pointer hover:bg-yellow-500/20 transition"><span class="text-white/50 text-[9px]">B7</span></div>
+            <div class="h-9 rounded-xl bg-white/[0.15] border border-white/10 flex items-center justify-center cursor-not-allowed"><span class="text-white/30 text-[9px]">B8</span></div>
+            <div class="h-9 rounded-xl bg-yellow-500/20 border border-yellow-500/40 flex items-center justify-center cursor-pointer hover:bg-yellow-500/40 transition"><span class="text-yellow-400 text-[9px]">B9</span></div>
+            <div class="h-9 rounded-xl bg-white/[0.04] border border-yellow-500/20 flex items-center justify-center cursor-pointer hover:bg-yellow-500/20 transition"><span class="text-white/50 text-[9px]">B10</span></div>
+          </div>
+        </div>
+
+        <!-- Row C -->
+        <div class="col-span-10 flex items-center gap-1">
+          <span class="[font-family:'Cinzel',serif] text-white/20 text-[10px] w-4">C</span>
+          <div class="flex-1 grid grid-cols-10 gap-2">
+            <div class="h-9 rounded-xl bg-white/[0.15] border border-white/10 flex items-center justify-center cursor-not-allowed"><span class="text-white/30 text-[9px]">C1</span></div>
+            <div class="h-9 rounded-xl bg-yellow-500/20 border border-yellow-500/40 flex items-center justify-center cursor-pointer hover:bg-yellow-500/40 transition"><span class="text-yellow-400 text-[9px]">C2</span></div>
+            <div class="h-9 rounded-xl bg-white/[0.04] border border-yellow-500/20 flex items-center justify-center cursor-pointer hover:bg-yellow-500/20 transition"><span class="text-white/50 text-[9px]">C3</span></div>
+            <div class="h-9 rounded-xl bg-white/[0.04] border border-yellow-500/20 flex items-center justify-center cursor-pointer hover:bg-yellow-500/20 transition"><span class="text-white/50 text-[9px]">C4</span></div>
+            <div class="h-9 rounded-xl bg-yellow-500 border border-yellow-600 flex items-center justify-center cursor-pointer"><span class="text-black text-[9px] font-bold">C5</span></div>
+            <div class="h-9 rounded-xl bg-white/[0.04] border border-yellow-500/20 flex items-center justify-center cursor-pointer hover:bg-yellow-500/20 transition"><span class="text-white/50 text-[9px]">C6</span></div>
+            <div class="h-9 rounded-xl bg-white/[0.15] border border-white/10 flex items-center justify-center cursor-not-allowed"><span class="text-white/30 text-[9px]">C7</span></div>
+            <div class="h-9 rounded-xl bg-yellow-500/20 border border-yellow-500/40 flex items-center justify-center cursor-pointer hover:bg-yellow-500/40 transition"><span class="text-yellow-400 text-[9px]">C8</span></div>
+            <div class="h-9 rounded-xl bg-white/[0.04] border border-yellow-500/20 flex items-center justify-center cursor-pointer hover:bg-yellow-500/20 transition"><span class="text-white/50 text-[9px]">C9</span></div>
+            <div class="h-9 rounded-xl bg-white/[0.15] border border-white/10 flex items-center justify-center cursor-not-allowed"><span class="text-white/30 text-[9px]">C10</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Legend -->
+      <div class="flex flex-wrap gap-4 pt-4 border-t border-yellow-500/10">
+        <div class="flex items-center gap-2">
+          <div class="w-6 h-6 rounded-lg bg-yellow-500 border border-yellow-600"></div>
+          <span class="[font-family:'Cinzel',serif] text-white/60 text-[10px] uppercase tracking-wider">Selected</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <div class="w-6 h-6 rounded-lg bg-yellow-500/20 border border-yellow-500/40"></div>
+          <span class="[font-family:'Cinzel',serif] text-white/60 text-[10px] uppercase tracking-wider">VIP Available</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <div class="w-6 h-6 rounded-lg bg-white/[0.04] border border-yellow-500/20"></div>
+          <span class="[font-family:'Cinzel',serif] text-white/60 text-[10px] uppercase tracking-wider">Available</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <div class="w-6 h-6 rounded-lg bg-white/[0.15] border border-white/10"></div>
+          <span class="[font-family:'Cinzel',serif] text-white/60 text-[10px] uppercase tracking-wider">Taken</span>
+        </div>
+      </div>
+
+    </section>
+
+    <div class="text-center text-yellow-500/20 text-lg tracking-[8px]">— ✦ —</div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="relative z-10 border-t border-yellow-500/20 bg-gradient-to-r from-blue-800 to-sky-900 py-12 mt-10">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="grid gap-8 md:grid-cols-4 mb-8">
+        <div>
+          <h4 class="[font-family:'Cinzel',serif] text-xl font-bold mb-4 text-white">Nice-Xclusive</h4>
+          <p class="text-sky-200 text-sm [font-family:'Cormorant_Garamond',serif] font-light">A premium platform for discovering and booking events you love.</p>
+        </div>
+        <div>
+          <h4 class="[font-family:'Cinzel',serif] text-xl font-bold mb-4 text-white">Quick Links</h4>
+          <ul class="space-y-2 text-sky-200 text-sm">
+            <li><a href="Aboutus.html" class="hover:text-yellow-400 transition [font-family:'Cinzel',serif] text-xs">About Us</a></li>
+            <li><a href="Services.html" class="hover:text-yellow-400 transition [font-family:'Cinzel',serif] text-xs">Services</a></li>
+            <li><a href="Contact-us.html" class="hover:text-yellow-400 transition [font-family:'Cinzel',serif] text-xs">Contact</a></li>
+            <li><a href="terms.html" class="hover:text-yellow-400 transition [font-family:'Cinzel',serif] text-xs">Terms & Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="[font-family:'Cinzel',serif] text-xl font-bold mb-4 text-white">Categories</h4>
+          <ul class="space-y-2 text-sky-200 text-sm">
+            <li><a href="#" class="hover:text-yellow-400 transition [font-family:'Cinzel',serif] text-xs">Tech Events</a></li>
+            <li><a href="#" class="hover:text-yellow-400 transition [font-family:'Cinzel',serif] text-xs">Music & Arts</a></li>
+            <li><a href="#" class="hover:text-yellow-400 transition [font-family:'Cinzel',serif] text-xs">Workshops</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="[font-family:'Cinzel',serif] text-xl font-bold mb-4 text-white">Follow Us</h4>
+          <div class="flex gap-4 text-sky-200">
+            <a href="#" class="w-9 h-9 rounded-lg border border-yellow-500/20 bg-white/[0.04] flex items-center justify-center hover:border-yellow-500 hover:text-yellow-400 transition font-bold text-sm">f</a>
+            <a href="#" class="w-9 h-9 rounded-lg border border-yellow-500/20 bg-white/[0.04] flex items-center justify-center hover:border-yellow-500 hover:text-yellow-400 transition font-bold text-sm">X</a>
+            <a href="#" class="w-9 h-9 rounded-lg border border-yellow-500/20 bg-white/[0.04] flex items-center justify-center hover:border-yellow-500 hover:text-yellow-400 transition text-base">📷</a>
+            <a href="#" class="w-9 h-9 rounded-lg border border-yellow-500/20 bg-white/[0.04] flex items-center justify-center hover:border-yellow-500 hover:text-yellow-400 transition font-bold text-sm">in</a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-6 text-center text-sky-200 text-xs [font-family:'Cinzel',serif]">
+        © 2026 Nice-Exclusive Event Booking Platform. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
